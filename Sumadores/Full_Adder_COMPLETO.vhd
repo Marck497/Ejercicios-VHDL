@@ -68,4 +68,6 @@ begin
 
     );
 
+    cout <= c1 or c2;
+
 end behave;
