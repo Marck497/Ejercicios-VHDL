@@ -92,7 +92,7 @@ entity adder_4b is
         A, B      : in std_logic_vector(3 DOWNTO 0); 
         Cin       : in std_logic;
         Cout      : out std_logic;
-        S         : out std_logic_vector(4 DOWNTO 0) --En el caso de que fuera un resultado de 5 bits esta contemplado en la salida final, ya que el bit que falta seria el del acarreo
+        S         : out std_logic_vector(3 DOWNTO 0) --En el caso de que fuera un resultado de 5 bits, se usa el acarreo final
 
     );
 
@@ -154,7 +154,7 @@ begin
         B => B(3),
         Cin => c3,
         S => S(3),
-        Cout => S(4)
+        Cout => Cout
 
     );
 
