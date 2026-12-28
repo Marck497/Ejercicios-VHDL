@@ -44,8 +44,28 @@ architecture behave of full_adder is
 
     end component;
 
-    signal 
+    signal s1, c1, c2 : std_logic; 
 
 begin
+
+    ha1: half_adder 
+    port map(
+
+        A => A,
+        B => B,
+        s => s1,
+        Cout => C1
+
+    );
+
+    ha2: half_adder
+    port map(
+
+        A => s1,
+        B => cin,
+        s => s,
+        Cout => C2 
+
+    );
 
 end behave;
